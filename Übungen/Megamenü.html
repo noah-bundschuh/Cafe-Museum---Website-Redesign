@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Megamenü</title>
+    <link rel="icon" type="image/x-icon" href="img/vehicle.png">
+    <style>
+        body {
+            margin: 0px;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            background-color: #fff7ed;
+        }
+
+        .header {
+            background-color: coral;
+            height: 100px;
+            /* box-shadow: 0px 5px 10px rgb(146, 146, 146); */
+            position: sticky;
+            display: flex;
+            align-items: center;
+            padding-left: 20px;
+        }
+
+        .dropButton {
+            background-color: rgb(76, 121, 206);
+            padding: 0.5em;
+            border-radius: 5px;
+            color: #ffffff;
+            font-size: 1.8em;
+            border: solid;
+            border-color: rgb(76, 121, 206);
+            transition-duration: 0.4s;
+            box-shadow: 3px 3px 10px rgb(66, 66, 66);
+            font-weight: 600;
+            margin: 20px;
+        }
+
+        .dropButton:hover {
+            background-color: transparent;
+            border-style: solid;
+            border-color: rgb(76, 121, 206);
+        }
+
+        .dropContent {
+            display: none;
+            position: absolute;
+            background-color: rgb(255, 155, 119);
+            width: 100%;
+            left: 0px;
+            top: 100px;
+        }
+
+        .megaHeader {
+            padding: 10px 30px 10px 30px;
+            background-color: rgb(250, 179, 153);
+            width: fit-content;
+        }
+
+        .DreiSpaltenGrid {
+            display: grid;
+            grid-template-columns: auto auto auto;
+        }
+
+        .spalteNavi {
+            text-align: center;
+        }
+
+        .unterpunkte {
+            padding: 10px;
+        }
+
+        .unterpunkte:hover {
+            background-color: rgb(250, 179, 153);
+        }
+
+        a {
+            text-decoration: none;
+            color: black;
+        }
+
+        .einAus:hover>.dropContent {
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+
+        <div class="einAus">
+
+            <button class="dropButton">Dropdown</button>
+
+            <div class="dropContent">
+
+                <div class="megaHeader">
+                    <h2>Herrenjacken</h2>
+                </div>
+
+                <div class="DreiSpaltenGrid">
+
+                    <div class="spalteNavi">
+                        <h3>Winter</h3>
+                        <div class="unterpunkte">
+                            <a href="#">Link 1</a>
+                        </div>
+                        <div class="unterpunkte">
+                            <a href="#">Link 2</a>
+                        </div>
+                        <div class="unterpunkte">
+                            <a href="#">Link 3</a>
+                        </div>
+                    </div>
+                    <div class="spalteNavi">
+                        <h3>Sommer</h3>
+                        <div class="unterpunkte">
+                            <a href="#">Link 1</a>
+                        </div>
+                        <div class="unterpunkte">
+                            <a href="#">Link 2</a>
+                        </div>
+                        <div class="unterpunkte">
+                            <a href="#">Link 3</a>
+                        </div>
+                    </div>
+                    <div class="spalteNavi">
+                        <h3>Übergang</h3>
+                        <div class="unterpunkte">
+                            <a href="#">Link 1</a>
+                        </div>
+                        <div class="unterpunkte">
+                            <a href="#">Link 2</a>
+                        </div>
+                        <div class="unterpunkte">
+                            <a href="#">Link 3</a>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="einAus">
+
+            <button class="dropButton">Zweidown</button>
+
+            <div class="dropContent">
+
+                <div class="megaHeader">
+                    <h2>Damenjacken</h2>
+                </div>
+
+                <div class="DreiSpaltenGrid">
+
+                    <div class="spalteNavi">
+                        <h3>Winter</h3>
+                        <div class="unterpunkte">
+                            <a href="#">Link 1</a>
+                        </div>
+                        <div class="unterpunkte">
+                            <a href="#">Link 2</a>
+                        </div>
+                        <div class="unterpunkte">
+                            <a href="#">Link 3</a>
+                        </div>
+                    </div>
+                    <div class="spalteNavi">
+                        <h3>Sommer</h3>
+                        <div class="unterpunkte">
+                            <a href="#">Link 1</a>
+                        </div>
+                        <div class="unterpunkte">
+                            <a href="#">Link 2</a>
+                        </div>
+                        <div class="unterpunkte">
+                            <a href="#">Link 3</a>
+                        </div>
+                    </div>
+                    <div class="spalteNavi">
+                        <h3>Übergang</h3>
+                        <div class="unterpunkte">
+                            <a href="#">Link 1</a>
+                        </div>
+                        <div class="unterpunkte">
+                            <a href="#">Link 2</a>
+                        </div>
+                        <div class="unterpunkte">
+                            <a href="#">Link 3</a>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

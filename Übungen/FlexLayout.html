@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Flex-Layout</title>
+
+    <style>
+        body {
+            margin: 0px;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            /*align-items: center;*/
+            height: 700px;
+            background-color: bisque;
+        }
+
+        .container>div {
+            width: 30%;
+            padding: 0.5em;
+            text-align: center;
+            border-radius: 0.5em;
+            margin: 0.2em;
+        }
+
+        img {
+            border-radius: 0.5em;
+        }
+
+        @media screen and (max-width: 1200px) {
+            .container {
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .container>div {
+                width: 45%;
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            .container {
+                flex-direction: column;
+                flex-wrap: nowrap;
+                justify-content: center;
+                height: 100%;
+            }
+
+            .container>div {
+                width: 97%;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+        <div style="background-color: rgb(90, 125, 201);">
+            <img src="img/Distorted MountainRange.jpg" width="80%"><br>
+            Hello World
+        </div>
+        <div style="background-color: rgb(226, 152, 68);">
+            <img src="img/Distorted MountainRange.jpg" width="80%"><br>
+            Text Text Text
+        </div>
+        <div style="background-color: rgb(109, 201, 90);">
+            <img src="img/Distorted MountainRange.jpg" width="80%"><br>
+            Text Text Text
+        </div>
+        <div style="background-color: rgb(33, 66, 138);">
+            <img src="img/Distorted Clouds.png" width="80%"><br>
+            Text Text Text
+        </div>
+        <div style="background-color: rgb(202, 102, 71);">
+            <img src="img/Distorted Clouds.png" width="80%"><br>
+            Text Text Text
+        </div>
+        <div style="background-color: rgb(25, 99, 71);">
+            <img src="img/Distorted Clouds.png" width="80%"><br>
+            Text Text Text
+        </div>
+    </div>
+
+</body>
+
+</html>

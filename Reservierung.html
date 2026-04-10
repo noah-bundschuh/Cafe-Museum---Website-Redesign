@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cafe Museum Redesign - Reservierung</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="img/icons/favicon-32x32.png" sizes="32x32">
+</head>
+
+<body>
+
+    <header>
+        <div class="headerInnerContainer">
+            <a href="index.html"><img src="img/icons/CafeMuseum_small.png"></a>
+
+            <div class="headerNavPoints">
+                <div>
+                    <a class="bodyL" href="index.html">Home</a>
+                </div>
+
+                <div id="popVeranstaltungen">
+                    <a class="bodyL" href="veranstaltungen/veranstaltungen1.html">Veranstaltungen</a>
+                    <div class="dropdownContent">
+                        <a>Programm Download</a>
+                        <a>Jazzfest Passau</a>
+                        <a>Veranstaltungsarchiv</a>
+                    </div>
+                </div>
+
+                <div id="popReservierung">
+                    <a class="bodyLBold" href="#">Reservierung</a>
+                    <div class="dropdownContent">
+                        <a>Preise & Ermäßigungen</a>
+                    </div>
+                </div>
+
+                <div id="popCafe">
+                    <a class="bodyL">Café</a>
+                    <div class="dropdownContent">
+                        <a>Speisen & Getränke</a>
+                        <a>Geschichte des Cafés</a>
+                        <a>Bilderagallerie</a>
+                        <a>Museum</a>
+                    </div>
+                </div>
+
+                <div>
+                    <a class="bodyL">Über uns</a>
+                </div>
+
+                <div id="popKontakt">
+                    <a class="bodyL">Kontakt</a>
+                    <div class="dropdownContent">
+                        <a>Newsletter</a>
+                        <a>Anfahrt</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="lightBlueBGBottomDS">
+            <h2>Reservierung</h2>
+        </div>
+
+        <div class="deepBlueBG">
+            <form class="reservierungForm">
+                <p><label for="veranstaltung">Veranstaltung:*</label><br>
+                    <select id="veranstaltung" name="veranstaltung">
+                        <option value="leroy">Di, 29.04.25 - 20:00 Uhr | LEROY EMMANUEL´S LMT CONNECTION</option>
+                        <option value="ars">Fr, 04.04.25 - 19:30 Uhr | ARS ANTIQUA AUSTRIA - MUSICA CAESAREA</option>
+                        <option value="son">Sa, 05.04.25 - 20:00 Uhr |
+                            SON OF THE VELVET RAT
+                        </option>
+                        <option value="newport">Di, 22.04.25 - 20:00 Uhr |
+                            NEWPORT FOLK NIGHT FEAT. VANDALISBIN
+                        </option>
+                    </select>
+                </p>
+
+                <div style="height: 1px;"></div>
+
+                <p><label for="tickets">Anzahl Tickets:*</label><br>
+                    <input type="number" id="tickets" name="tickets" min="1" value="1">
+                </p>
+
+                <div style="height: 50px;"></div>
+
+                <div class="formRow">
+                    <p><label for="vorname">Vorname:*</label><br>
+                        <input type="text" id="vorname" name="vorname">
+                    </p>
+
+                    <p> <label for="nachname">Nachname:*</label><br>
+                        <input type="text" id="nachname" name="nachname">
+                    </p>
+                </div>
+                <br>
+
+                <div class="formRow">
+                    <p><label for="mail">E-Mail:*</label><br>
+                        <input type="email" id="mail" name="mail">
+                    </p>
+
+                    <p> <label for="telefon">Telefon:*</label><br>
+                        <input type="text" id="telefon" name="telefon">
+                    </p>
+                </div>
+
+                <p class="bodyM" id="reservierungInfo">Die Bezahlung "Reservierter Karten" erfolgt an der Abendkasse.
+                    Nicht entschuldigte Reservierungen, die nicht eingehalten werden, müssen wir in gegebenem Fall
+                    nachberechnen. Wir danken für Ihr Verständnis!</p>
+
+                <a class="buttonMainL" onclick="on('overlayR')" href="#">Absenden</a>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footerInnerContainer">
+            <div>
+                <p class="bodyS">
+                    © 2025 JazzFest Passau e.V., Bräugasse 17, 94032 Passau<br>
+                    Cafe Museum<br>
+                    +49 851 21246410 - <a class="bodyLink"
+                        href="mailto:noah.bundschuh@gmail.com">music@cafe-musuem.de</a>
+                </p>
+                <div class="footerIconGrid">
+                    <a href="#"><img src="img/icons/yelp.png"></a>
+                    <a href="#"><img src="img/icons/Tripadvisor.png"></a>
+                </div>
+            </div>
+
+            <div>
+                <p class="bodyS">
+                    <a class="bodySBold"> Öffnungszeiten:</a><br>
+                    Di bis So 12:00 18:00 Uhr<br>
+                    Mo und Feiertage geschlossen
+                </p>
+                <p class="bodyS">
+                    bei Veranstaltungen bis 23 Uhr
+                </p>
+            </div>
+
+            <div>
+                <p><a class="bodyLink" href="#">Datenschutz</a></p>
+                <p><a class="bodyLink" href="#">Satzung</a></p>
+                <p><a class="bodyLink" href="#">Impressum</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Overlays -->
+    <div>
+        <div class="galleryOverlay" id="overlayR" onclick="off(id)">
+            <div class="mainTextboxL" style="width: fit-content; padding-left: 60px; padding-right: 60px;">
+                <h6>Ihre Reservierung wurde hinterlegt</h6>
+                <a class="buttonSecS" style="margin: 20px auto; cursor: pointer;">✕ Schließen</a>
+            </div>
+        </div>
+
+        <script>
+            function on(id) {
+                document.getElementById(id).style.display = "flex";
+            }
+
+            function off(id) {
+                document.getElementById(id).style.display = "none";
+                console.log("off")
+            }
+        </script>
+    </div>
+
+</body>
+
+</html>

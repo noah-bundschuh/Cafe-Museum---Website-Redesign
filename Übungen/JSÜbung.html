@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>JS-Übung</title>
+    <link rel="icon" type="image/x-icon" href="img/vehicle.png">
+    <style>
+        :root {
+            --blue: #1e90ff;
+            --white: #ffffff;
+        }
+        
+        body {
+            background-color: rgb(56, 71, 30);
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            padding: 1em;
+            color: antiquewhite;
+            transition: background-color 1s;
+
+        }
+
+        #klick {
+            background-color: rgb(218, 99, 56);
+            font-size: 2em;
+            padding: 0.5em;
+            border: solid;
+            border-color: rgb(238, 119, 76);
+            color: antiquewhite;
+            border-radius: 20px;
+            box-shadow: 5px 5px 5px rgb(25, 32, 14);
+            margin-right: 1em;
+            margin-bottom: 0.5em;
+        }
+
+        #klick:hover {
+            background-color: rgb(255, 91, 31);
+            border-color: rgb(252, 117, 68);
+            box-shadow: 10px 10px 10px rgb(25, 32, 14);
+        }
+
+        .neueEinstellungen {
+            background-color: rgb(54, 17, 36);
+            font-family: 'Times New Roman', Times, serif;
+            color: rgb(92, 179, 81);
+        }
+
+        #varBtn {
+            background-color: var(--blue);
+        }
+    </style>
+</head>
+
+
+<body id="bod">
+
+    <button id="klick" onclick="cssSwitch()">CSS-Switch</button>
+
+    <button id="klick" onclick="cssKlassenaenderung()">Klasse hinzufügen</button>
+
+    <button id="klick" onclick="cssKlassenloeschung()">Klasse löschen</button>
+
+    <button id="klick" onclick="cssKlassentoggle()">Klasse togglen</button>
+
+    <button id="varBtn">Farbe</button>
+
+    <p>
+        Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum
+        sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec quam felis, ultricies
+        nec, pellentesque eu, pretium quis, sem. Nulla consequat massa quis enim. Donec pede justo, fringilla vel,
+        aliquet nec, vulputate eget, arcu. In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo. Nullam dictum
+        felis eu pede mollis pretium. Integer tincidunt. Cras dapibus. Vivamus elementum semper nisi. Aenean vulputate
+        eleifend tellus. Aenean leo ligula, porttitor eu, consequat vitae, eleifend ac, enim. Aliquam lorem ante,
+        dapibus in, viverra quis, feugiat a.
+    </p>
+
+    <img src="img/btn1.png" id="btn" onclick="imgTausch()">
+
+
+    <script>
+
+        function cssSwitch() {
+            let b = document.getElementById("bod");
+            if (b.style.backgroundColor == "rgb(5, 15, 30)") {
+                b.style = "";
+            }
+            else {
+                b.style.backgroundColor = "rgb(5, 15, 30)";
+                b.style.fontFamily = "'Times New Roman', Times, serif";
+                b.style.color = "orange";
+            }
+        }
+
+        function cssKlassenaenderung() {
+            let b = document.getElementById("bod");
+            b.classList.add("neueEinstellungen");
+        }
+
+        function cssKlassenloeschung() {
+            let b = document.getElementById("bod");
+            b.classList.remove("neueEinstellungen");
+        }
+
+        function cssKlassentoggle() {
+            let b = document.getElementById("bod");
+            b.classList.toggle("neueEinstellungen");
+        }
+
+        let toggleSwitch = false;
+
+        function imgTausch() {
+            let button = document.getElementById("btn");
+            let b = document.getElementById("bod");
+            if (toggleSwitch == false) {
+                button.src = "img/btn2.png";
+                toggleSwitch = true;
+                b.style.transition = "0s";
+                b.style.backgroundColor = "rgb(0, 0, 0)";
+            }
+            else {
+                button.src = "img/btn1.png";
+                toggleSwitch = false;
+                b.style = "";
+            }
+        }
+
+    </script>
+
+</body>
+
+</html>
